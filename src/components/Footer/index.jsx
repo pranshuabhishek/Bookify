@@ -41,16 +41,16 @@ const Footer = () => {
           <div>
             <h4 className="text-xl font-semibold mb-4">Connect With Us</h4>
             <div className="flex space-x-4">
-              <a href="https://github.com/codeeraryan" className="text-3xl hover:text-purple-300 transition">
+              <a href="https://github.com/pranshuabhishek" className="text-3xl hover:text-purple-300 transition">
                 <IoLogoGithub />
               </a>
-              <a href="https://www.linkedin.com/in/aryan-pandey-thedeveloper" className="text-3xl hover:text-purple-300 transition">
+              <a href="https://www.linkedin.com/in/pranshu-kumar-48683b298/" className="text-3xl hover:text-purple-300 transition">
                 <IoLogoLinkedin />
               </a>
-              <a href="https://x.com/aryanpandey0326" className="text-3xl hover:text-purple-300 transition">
+              <a href="https://www.youtube.com/@pranshukumar1613" className="text-3xl hover:text-purple-300 transition">
                 <IoLogoTwitter />
               </a>
-              <a href="mailto:aryanpandey0326@gmail.com" className="text-3xl hover:text-purple-300 transition">
+              <a href="mailto:pranshubarhat@gmail.com" className="text-3xl hover:text-purple-300 transition">
                 <IoMail />
               </a>
             </div>
@@ -59,7 +59,7 @@ const Footer = () => {
 
         {/* Copyright */}
         <div className="text-center text-purple-300 mt-8 border-t border-purple-800 pt-4">
-          © 2025 Bookify. All Rights Reserved.
+          © 2026 Bookify. All Rights Reserved.
         </div>
       </footer>
   )
